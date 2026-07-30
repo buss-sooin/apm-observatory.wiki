@@ -1,5 +1,3 @@
-# apm-observatory 위키
-
 이 위키는 [README](https://github.com/buss-sooin/apm-observatory)가 소개한 프로젝트의 설계 근거와 구현 세부사항, 실행 절차를 담고 있습니다.
 
 **위키 항목**
