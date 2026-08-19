@@ -18,7 +18,7 @@ flowchart LR
     subgraph HJ["HTTP JSON"]
         direction TB
         HJ1["요청마다<br/>TCP 연결 수립"]
-        HJ2["{&quot;cpu&quot;:0.45,<br/>&quot;heap&quot;:1024,...}"]
+        HJ2["text: { cpu: 0.45,<br/>heap: 1024, ... }"]
         HJ3["텍스트 직렬화<br/>→ 파싱 비용"]
         HJ4["HTTP 헤더<br/>오버헤드"]
         HJ1 ~~~ HJ2 ~~~ HJ3 ~~~ HJ4
