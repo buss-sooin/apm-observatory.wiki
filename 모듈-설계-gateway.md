@@ -137,7 +137,7 @@ flowchart TB
         LA(["agent"])
         LG[["gateway<br/>역직렬화"]]
         LR2@{ shape: h-cyl, label: "Redis Streams · Map 객체<br/>Consumer Group + ACK · AOF 보존" }
-        LC[["collectorserver<br/>m.get(&quot;cpu_usage&quot;)"]]
+        LC[["collectorserver<br/>m.get(cpu_usage)"]]
         LCOMMON["common 모듈<br/>Protobuf · gRPC"]
         LA --> LG
         LG --> LR2 --> LC
